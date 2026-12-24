@@ -25,7 +25,7 @@
 <body>
 <main>
 <h1>Shatter – Privacy Policy</h1>
-<p class="muted">Effective date: 22 December 2026 · Developer: Hashim Saleem ·
+<p class="muted">Effective date: 24 December 2026 · Developer: Hashim Saleem ·
   Contact: <a href="mailto:kohasarmart@gmail.com">kohasarmart@gmail.com</a></p>
 
 <p>This policy explains what information the Android game <strong>Shatter</strong>
@@ -33,11 +33,15 @@
 Shatter has no accounts and no sign-in. We do not ask for your name, email address,
 phone number, contacts, photos or precise location, and we never sell your information.</p>
 
-<h2>1. Information kept only on your phone</h2>
+<h2>1. Game progress saved on your phone</h2>
 <p>Your game progress and settings are saved on your device: best score, Adventure levels and
 stars, stained-glass windows, sound and vibration settings, and whether you have seen the
-tutorial. This information is not sent to us. It is deleted when you uninstall the game or clear
-its data in Android settings.</p>
+tutorial. We do not receive this saved data. (Some game events, such as your final score, are sent
+separately to Firebase Analytics: see section 2.) It is removed from your phone when you uninstall the
+game or clear its data in Android settings.</p>
+<p>If backup is turned on in your Android settings, Android may also keep a copy of this saved data in
+your own Google account and restore it when you install the game again. You control this in your
+phone's backup settings. We cannot see that copy.</p>
 
 <h2>2. Information collected by Google services in the game</h2>
 <p>Shatter uses the following services from Google. They collect some information automatically
@@ -46,21 +50,23 @@ from your device:</p>
   <tr><th>Service</th><th>What it uses</th><th>Why</th></tr>
   <tr>
     <td>Google AdMob<br>(ads)</td>
-    <td>Advertising ID, IP address (gives an approximate location), device model and Android
-      version, app version, and how you interact with ads.</td>
-    <td>To show ads, measure them and prevent fraud. Whether ads are personalised depends on
+    <td>Advertising ID, app set ID (an ID for apps from the same developer), IP address (gives an
+      approximate location), device model and Android version, app version, how you interact with the
+      app and its ads (such as app launches, taps and video views), and crash logs and performance
+      data (such as launch time, hang rate and energy use).</td>
+    <td>To show ads, measure and analyse them, and prevent fraud. Whether ads are personalised depends on
       your consent choice (section 3).</td>
   </tr>
   <tr>
     <td>Firebase Analytics</td>
-    <td>A random app-instance ID, device model, Android version, language, approximate location
+    <td>A random app-instance ID, the advertising ID (when available), device model, Android version, language, approximate location
       (country/region from IP address), and game events such as starting a game, finishing a
       level, final score, and whether a reward ad was watched.</td>
     <td>To understand how the game is played, fix problems and improve it.</td>
   </tr>
   <tr>
     <td>Firebase Remote Config</td>
-    <td>A random installation ID and app version.</td>
+    <td>A random installation ID, app version, Android version, country, language and time zone.</td>
     <td>To fetch game settings (for example how often ads may appear) without an app update.</td>
   </tr>
 </table>
@@ -84,14 +90,16 @@ apps that use its services</a> and
 </ul>
 
 <h2>4. How long information is kept</h2>
-<p>Information on your phone stays until you uninstall the game or clear its data. Information
+<p>Information on your phone stays until you uninstall the game or clear its data. A backup copy in
+your Google account is kept under your Android backup settings. Information
 collected by Google services is kept by Google for a limited time according to its retention
 settings and policies.</p>
 
 <h2>5. Your choices and deleting your data</h2>
 <ul>
   <li>Change your ad consent in <strong>Settings → Privacy options</strong>.</li>
-  <li>Delete all game data on your phone by uninstalling Shatter or clearing its storage.</li>
+  <li>Delete all game data on your phone by uninstalling Shatter or clearing its storage. If
+    Android backup is on, delete the backup in your Google account settings too.</li>
   <li>To ask a question about your data, or to ask us to delete analytics data linked to your
     device, email <a href="mailto:kohasarmart@gmail.com">kohasarmart@gmail.com</a>. Because we do
     not know who you are, we may ask for information that helps us find your device's data.</li>
